@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>FACE SLIM - Perfil da Empresa (CNPJ 53.246.899/0001-93)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0f1724; --card:#0b1220; --accent:#ff6b6b; --muted:#9aa4b2; --glass: rgba(255,255,255,0.03);
+    --radius:14px; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(180deg,#031021 0%, #081226 100%);color:#e6eef6;min-height:100vh}
+  .wrap{max-width:1100px;margin:28px auto;padding:24px}
+  header{display:flex;gap:18px;align-items:center}
+  .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,#ff6b6b,#ffb86b);display:flex;align-items:center;justify-content:center;font-weight:800;color:#081226;font-size:18px;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+  h1{margin:0;font-size:20px}
+  p.lead{margin:6px 0 0;color:var(--muted);font-size:13px}
+  .grid{display:grid;grid-template-columns:1fr 340px;gap:20px;margin-top:20px}
+  .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(2,6,23,.6);border:1px solid rgba(255,255,255,0.02)}
+  .buttons{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  button.btn{background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));color:#e8f0f8;border:1px solid rgba(255,255,255,0.04);padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:600}
+  button.primary{background:linear-gradient(90deg,var(--accent),#ffb86b);color:#081226;border:none}
+  .meta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .meta{background:var(--glass);padding:10px;border-radius:10px;min-width:120px;font-size:13px;color:var(--muted)}
+  .small{font-size:13px;color:var(--muted)}
+  .section{margin-top:14px}
+  .map{height:220px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+  .right-col .card{position:sticky;top:28px}
+  .list{margin:0;padding:0;list-style:none}
+  .list li{padding:10px 0;border-bottom:1px dashed rgba(255,255,255,0.02)}
+  footer{margin-top:26px;color:var(--muted);font-size:13px;text-align:center}
+  /* modal */
+  .modal-back{position:fixed;inset:0;background:rgba(2,6,23,0.6);display:none;align-items:center;justify-content:center;padding:20px;z-index:60}
+  .modal{background:#071122;padding:18px;border-radius:12px;max-width:760px;width:100%;box-shadow:0 20px 60px rgba(2,6,23,.8);border:1px solid rgba(255,255,255,0.03)}
+  .close{background:transparent;border:1px solid rgba(255,255,255,0.03);padding:6px 8px;border-radius:8px;color:var(--muted);cursor:pointer}
+  code{background:rgba(255,255,255,0.02);padding:6px;border-radius:6px;color:#bfe9ff}
+  .badge{display:inline-block;background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:8px;color:var(--muted);font-size:12px}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div class="logo">FS</div>
+    <div>
+      <h1>FACE SLIM ODONTOLOGIA ESTÉTICA LTDA</h1>
+      <p class="lead">Cartão CNPJ: <strong>53.246.899/0001-93</strong> — Clínica / Atividade Odontológica • Nova Iguaçu - RJ</p>
+      <div class="buttons">
+        <button class="btn" onclick="openSection('sobre')">Sobre</button>
+        <button class="btn" onclick="openSection('servicos')">Serviços</button>
+        <button class="btn" onclick="openSection('socios')">Sócios / Administração</button>
+        <button class="btn" onclick="openSection('documentos')">Documentos & Situação</button>
+        <button class="btn" onclick="openSection('contato')">Contato</button>
+        <button class="btn primary" onclick="openSection('local')">Localização</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <!-- SOBRE -->
+      <section id="sobre" class="section">
+        <h2>Sobre a Empresa</h2>
+        <p class="small" id="descricao">
+          Razão social: <strong>FACE SLIM ODONTOLOGIA ESTETICA LTDA</strong><br />
+          CNPJ: <strong>53.246.899/0001-93</strong><br />
+          Natureza jurídica: Sociedade Empresária Limitada • Atividade principal: Atividade Odontológica (CNAE) • Situação cadastral: <strong>ATIVA</strong>.
+        </p>
+
+        <div class="meta-row">
+          <div class="meta">Abertura: <strong id="fundacao">18/12/2023</strong></div>
+          <div class="meta">Matriz: <strong>Av. Dr. Mário Guimarães, 428 - Sala 706</strong></div>
+          <div class="meta">Cidade: <strong>Nova Iguaçu - RJ</strong></div>
+        </div>
+      </section>
+
+      <!-- SERVICOS -->
+      <section id="servicos" class="section" style="display:none">
+        <h2>Serviços (sugestão de apresentação)</h2>
+        <ul class="list">
+          <li><strong>Clínica Geral</strong> — Atendimentos, limpeza, restaurações.</li>
+          <li><strong>Estética Odontológica</strong> — Clareamentos, facetas, harmonização.</li>
+          <li><strong>Ortodontia</strong> — Aparelhos convencionais e alinhadores.</li>
+          <li><strong>Procedimentos Estéticos Faciais</strong> — Preenchimentos e toxina (se aplicável).</li>
+        </ul>
+        <p class="small">Obs: campos de serviços são editáveis conforme currículo da clínica.</p>
+      </section>
+
+      <!-- SOCIOS -->
+      <section id="socios" class="section" style="display:none">
+        <h2>Sócios / Administradores</h2>
+        <ul class="list">
+          <li><strong>Administrador indicado:</strong> Larissa Dantas de Almeida Santos.</li>
+        </ul>
+        <p class="small">Dados de quadro societário extraídos de bases públicas; para confirmação legal utilize o Comprovante de Inscrição e Situação Cadastral da Receita Federal.</p>
+      </section>
+
+      <!-- DOCUMENTOS -->
+      <section id="documentos" class="section" style="display:none">
+        <h2>Documentos & Situação Cadastral</h2>
+        <p class="small">Você pode emitir o comprovante de inscrição e situação cadastral direto no site da Receita Federal (serviço de consulta CNPJ). Também disponibilizamos um botão para abrir a página da Receita em nova aba.</p>
+        <div style="margin-top:8px">
+          <button class="btn" onclick="window.open('https://www.gov.br/receitafederal/pt-br')">Abrir Receita Federal</button>
+          <button class="btn" onclick="copyCNPJ()">Copiar CNPJ</button>
+        </div>
+        <div style="margin-top:12px">
+          <code id="cnpjcode">53246899000193</code>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="contato" class="section" style="display:none">
+        <h2>Contato</h2>
+        <p class="small">Endereço: Av. Dr. Mário Guimarães, 428, Sala 706 — Centro, Nova Iguaçu - RJ • CEP: 26255-230</p>
+        <p class="small">Telefone / Email: (não disponível nas bases consultadas) — adicione quando tiver.</p>
+
+        <form id="msgForm" onsubmit="event.preventDefault();sendMsg();">
+          <label class="small">Enviar mensagem rápida</label>
+          <div style="display:flex;gap:8px;margin-top:8px;">
+            <input id="nome" placeholder="Seu nome" style="flex:1;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:#061022;color:#dff1ff" />
+            <input id="tel" placeholder="Telefone / Email" style="width:220px;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:#061022;color:#dff1ff" />
+          </div>
+          <textarea id="msg" rows="4" placeholder="Mensagem..." style="width:100%;margin-top:10px;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);background:#061022;color:#dff1ff"></textarea>
+          <div style="margin-top:10px;display:flex;gap:8px;justify-content:flex-end">
+            <button class="btn" type="button" onclick="resetForm()">Limpar</button>
+            <button class="btn primary" type="submit">Enviar (simulado)</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- LOCAL -->
+      <section id="local" class="section" style="display:none">
+        <h2>Localização</h2>
+        <div class="map" id="mapWrapper">
+          <!-- mapa embutido via iframe dinâmico -->
+          <iframe id="mapframe" width="100%" height="100%" frameborder="0" style="border:0"
+            src=""
+            allowfullscreen></iframe>
+        </div>
+        <p class="small" style="margin-top:8px">Endereço oficial registrado: Av. Dr. Mário Guimarães, 428, Sala 706 — Centro, Nova Iguaçu - RJ • CEP: 26255-230</p>
+        <div style="margin-top:8px">
+          <button class="btn" onclick="openMaps()">Abrir no Google Maps</button>
+        </div>
+      </section>
+
+    </div>
+
+    <aside class="right-col">
+      <div class="card">
+        <h3>Resumo rápido</h3>
+        <div style="margin-top:8px">
+          <div class="badge">CNPJ</div> <strong style="margin-left:8px">53.246.899/0001-93</strong>
+        </div>
+        <div style="margin-top:10px" class="small">
+          <strong>Nome:</strong> FACE SLIM ODONTOLOGIA ESTETICA LTDA<br />
+          <strong>Situação:</strong> ATIVA<br />
+          <strong>Fundação:</strong> 18/12/2023<br />
+          <strong>Endereço:</strong> Av. Dr. Mário Guimarães, 428 - Sala 706, Nova Iguaçu - RJ
+        </div>
+
+        <div style="margin-top:16px">
+          <h4>Ações rápidas</h4>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+            <button class="btn" onclick="openSection('documentos')">Ver Situação Cadastral</button>
+            <button class="btn" onclick="openSection('socios')">Quadro societário</button>
+            <button class="btn" onclick="downloadVCard()">Salvar contato (vcf)</button>
+            <button class="btn primary" onclick="openSection('contato')">Agendar Visita</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:14px">
+        <h4>Observações legais</h4>
+        <p class="small">Informações acima foram extraídas de bases públicas de consulta CNPJ. Para fins legais, emita o comprovante oficial na Receita Federal e/ou faça consulta completa em órgãos de proteção ao crédito quando necessário.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    Dados consultados automaticamente a partir de registros públicos (bases de CNPJ). Veja referências no final da página.
+  </footer>
+</main>
+
+<!-- Modal (usado para mostrar informações longas) -->
+<div class="modal-back" id="modal">
+  <div class="modal" role="dialog" aria-modal="true">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <strong id="modalTitle">Detalhes</strong>
+      <button class="close" onclick="closeModal()">Fechar ✕</button>
+    </div>
+    <div id="modalBody" style="margin-top:12px"></div>
+  </div>
+</div>
+
+<script>
+  // ===== dados preenchidos a partir da consulta =====
+  const empresa = {
+    razao: "FACE SLIM ODONTOLOGIA ESTETICA LTDA",
+    cnpj: "53.246.899/0001-93",
+    cnpjnum: "53246899000193",
+    abertura: "18/12/2023",
+    situacao: "ATIVA",
+    endereco: "Av. Dr. Mário Guimarães, 428 - Sala 706, Centro",
+    cidade: "Nova Iguaçu",
+    uf: "RJ",
+    cep: "26255-230",
+    administrador: "Larissa Dantas de Almeida Santos",
+    atividade: "Atividade Odontológica"
+  };
+
+  // inicial
+  document.getElementById('cnpjcode').textContent = empresa.cnpjnum;
+
+  // seção toggle
+  function openSection(id){
+    const sections = ['sobre','servicos','socios','documentos','contato','local'];
+    for(const s of sections){
+      const el = document.getElementById(s);
+      if(!el) continue;
+      el.style.display = (s === id ? '' : 'none');
+    }
+    if(id === 'local') loadMap();
+  }
+
+  // modal
+  function openModal(title,html){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalBody').innerHTML = html;
+    document.getElementById('modal').style.display = 'flex';
+  }
+  function closeModal(){
+    document.getElementById('modal').style.display = 'none';
+  }
+
+  // copiar cnpj
+  function copyCNPJ(){
+    navigator.clipboard?.writeText(empresa.cnpj).then(()=>{
+      openModal('Copiado','CNPJ <strong>'+empresa.cnpj+'</strong> copiado para a área de transferência.');
+    }).catch(()=>{ openModal('Atenção','Não foi possível copiar automaticamente. Selecione e copie: <code>'+empresa.cnpj+'</code>'); });
+  }
+
+  // enviar mensagem (simulado)
+  function sendMsg(){
+    const nome = document.getElementById('nome').value || 'Anônimo';
+    const tel = document.getElementById('tel').value || 'não informado';
+    const msg = document.getElementById('msg').value || '';
+    const html = '<p><strong>Mensagem simulada enviada:</strong></p><p><strong>Nome:</strong> '+nome+'<br /><strong>Contato:</strong> '+tel+'<br /><strong>Mensagem:</strong><br/>'+escapeHtml(msg)+'</p>';
+    openModal('Mensagem',html);
+    resetForm();
+  }
+  function resetForm(){ document.getElementById('nome').value=''; document.getElementById('tel').value=''; document.getElementById('msg').value=''; }
+
+  // VCF (simples)
+  function downloadVCard(){
+    const vcf = [
+      "BEGIN:VCARD",
+      "VERSION:3.0",
+      "FN:"+empresa.razao,
+      "ORG:"+empresa.razao,
+      "ADR;TYPE=WORK:;;"+empresa.endereco+";"+empresa.cidade+";"+empresa.uf+";;"+empresa.cep,
+      "NOTE:CNPJ "+empresa.cnpj,
+      "END:VCARD"
+    ].join("\\n");
+    const blob = new Blob([vcf], {type:'text/vcard'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a'); a.href = url; a.download = empresa.razao.replace(/\s+/g,'_')+'.vcf'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+  }
+
+  // abrir maps
+  function openMaps(){
+    const q = encodeURIComponent(empresa.endereco + ', ' + empresa.cidade + ' ' + empresa.uf);
+    window.open('https://www.google.com/maps/search/?api=1&query=' + q, '_blank');
+  }
+
+  function loadMap(){
+    const q = encodeURIComponent(empresa.endereco + ', ' + empresa.cidade + ' ' + empresa.uf);
+    const src = 'https://www.google.com/maps?q=' + q + '&output=embed';
+    const frame = document.getElementById('mapframe');
+    if(frame.getAttribute('src') === '') frame.setAttribute('src', src);
+  }
+
+  // small util
+  function escapeHtml(text){ return text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+  // ao carregar, mostra SOBRE
+  openSection('sobre');
+
+  // preenche alguns elementos visuais (caso queira editar dinamicamente)
+  document.querySelectorAll('[data-razao]').forEach(el=>el.textContent = empresa.razao);
+</script>
+</body>
+</html>
